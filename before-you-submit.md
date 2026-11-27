@@ -1,6 +1,12 @@
 # Before you submit
 
-The basic checks confirm that your work is there. They don't judge whether it's right. Your instructor reads your pull requests and evidence notes with four questions. Ask them of your own work first.
+The basic checks confirm that the system runs: CI is green with `poe verify` and the secret scan is clean. They don't judge whether your work is right, and they don't read the rest of your submission. Your instructor reads your pull requests and evidence notes with four questions. Ask them of your own work first.
+
+## Is everything there that no check reads?
+
+- Does your pull request add or change at least one test under `tests/student/`?
+- Is your evidence note at `docs/capstone/task-02.md`, and does each of its three headings, **What I built**, **How I checked it** and **What I'd defend**, have text under it?
+- Is the CI workflow file exactly as the template supplied it?
 
 ## Did you meet the Task's requirements?
 
